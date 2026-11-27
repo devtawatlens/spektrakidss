@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpektraKids - Profil Siswa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#FFFDF6] min-h-screen flex flex-col justify-between p-6 md:p-12 relative overflow-x-hidden"
+  >
+    <!-- HEADER / HAMBURGER MENU BUTTON -->
+    <div>
+      <button
+        onclick="toggleMenu()"
+        class="text-gray-700 hover:text-black focus:outline-none mb-6"
+      >
+        <!-- Icon Garis Tiga (Hamburger) -->
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M4 6h16M4 12h16M4 18h16"
+          ></path>
+        </svg>
+      </button>
+
+      <!-- KARTU PROFIL SISWA -->
+      <div
+        class="bg-white border border-orange-100 rounded-3xl p-6 shadow-sm flex items-center gap-5 max-w-4xl mx-auto mb-8"
+      >
+        <!-- Foto Profil (Ditarik dari localStorage atau default Mascot) -->
+        <div
+          class="w-24 h-24 rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 shrink-0 flex items-center justify-center"
+        >
+          <img
+            id="profilFoto"
+            src="asset/Mascot.png"
+            alt="Foto Siswa"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div>
+          <h2
+            id="profilNama"
+            class="text-xl md:text-2xl font-extrabold text-[#5323C6]"
+          >
+            Halo, Carmen!
+          </h2>
+          <p class="text-gray-500 text-xs md:text-sm mt-0.5">
+            Siap lanjut petualangan hari ini?
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- KONTEN UTAMA: KARTU MENU (TES & MATERI) -->
+    <div
+      class="max-w-4xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 my-auto"
+    >
+      <!-- Card 1: Tes Warna Ishihara -->
+      <div
+        class="bg-white border border-gray-200 rounded-3xl p-6 flex flex-col justify-between shadow-sm"
+      >
+        <div>
+          <h3 class="font-extrabold text-[#5323C6] text-lg mb-0.5">
+            Tes Warna Ishihara
+          </h3>
+          <p class="text-xs text-gray-400 mb-6">Coba Tes</p>
+        </div>
+        <div class="flex items-center justify-between">
+          <div class="w-20 h-20 flex items-center justify-center">
+            <img
+              src="asset/Normal.png"
+              alt="Normal"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <a
+            href="petunjuk.html"
+            class="bg-[#FF902E] hover:bg-[#e07b22] text-white font-bold text-sm px-8 py-2.5 rounded-xl shadow-md transition"
+          >
+            Mulai
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2: Mengenal Mata -->
+      <div
+        class="bg-white border border-gray-200 rounded-3xl p-6 flex flex-col justify-between shadow-sm"
+      >
+        <div>
+          <h3 class="font-extrabold text-[#5323C6] text-lg mb-0.5">
+            Mengenal Mata
+          </h3>
+          <p class="text-xs text-gray-400 mb-6">
+            Bagaimana mata melihat warna?
+          </p>
+        </div>
+        <div class="flex items-center justify-between">
+          <div class="w-20 h-20 flex items-center justify-center">
+            <img
+              src="asset/Mata lagi.png"
+              alt="Mata"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <a
+            href="materi.html"
+            class="bg-[#FF902E] hover:bg-[#e07b22] text-white font-bold text-sm px-8 py-2.5 rounded-xl shadow-md transition"
+          >
+            Belajar
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div></div>
+
+    <!-- HAMBURGER SIDEBAR MENU (Tampil dari kiri ketika di klik) -->
+    <div
+      id="sidebarOverlay"
+      class="fixed inset-0 bg-black/40 z-40 hidden transition-opacity"
+      onclick="toggleMenu()"
+    ></div>
+    <div
+      id="sidebarMenu"
+      class="fixed top-0 left-0 h-full w-72 bg-[#FFFDF6] shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 ease-in-out p-6 flex flex-col justify-between border-r border-orange-100"
+    >
+      <div>
+        <!-- Tombol Tutup (X) & Logo -->
+        <div class="flex items-center justify-between mb-10">
+          <img src="asset/SpektraKids.png" alt="SpektraKids" class="h-6" />
+          <button
+            onclick="toggleMenu()"
+            class="text-gray-600 hover:text-black font-bold text-xl p-1"
+          >
+            ✕
+          </button>
+        </div>
+
+        <!-- Menu Navigasi Sidebar -->
+        <nav class="flex flex-col gap-6">
+          <a
+            href="profil.html"
+            class="flex items-center gap-3 text-[#5323C6] font-bold text-base hover:opacity-80"
+          >
+            <!-- Icon Profil -->
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              ></path>
+            </svg>
+            Profil
+          </a>
+          <a
+            href="materi.html"
+            class="flex items-center gap-3 text-[#5323C6] font-bold text-base hover:opacity-80"
+          >
+            <!-- Icon Materi -->
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+              ></path>
+            </svg>
+            Materi
+          </a>
+          <a
+            href="tentang-kami.html"
+            class="flex items-center gap-3 text-[#5323C6] font-bold text-base hover:opacity-80"
+          >
+            <!-- Icon Tentang Kami -->
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              ></path>
+            </svg>
+            Tentang Kami
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- SKRIP JAVASCRIPT UNTUK MENANGKAP DATA INPUT & HAMBURGER MENU -->
+    <script>
+      // Fungsi buka/tutup hamburger menu
+      function toggleMenu() {
+        const sidebar = document.getElementById("sidebarMenu");
+        const overlay = document.getElementById("sidebarOverlay");
+        sidebar.classList.toggle("-translate-x-full");
+        overlay.classList.toggle("hidden");
+      }
+
+      // Menangkap data nama dan foto dari halaman isi data (localStorage)
+      window.addEventListener("DOMContentLoaded", () => {
+        const savedNama = localStorage.getItem("namaSiswa");
+        const savedFoto = localStorage.getItem("fotoSiswa");
+
+        if (savedNama) {
+          document.getElementById("profilNama").innerText =
+            `Halo, ${savedNama}!`;
+        }
+        if (savedFoto) {
+          document.getElementById("profilFoto").src = savedFoto;
+        }
+      });
+    </script>
+  </body>
+</html>

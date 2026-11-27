@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpektraKids - Tes 4</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#FFFDF6] min-h-screen flex flex-col justify-between p-6 md:p-12 relative overflow-x-hidden"
+  >
+    <div>
+      <div class="flex items-center gap-2 mb-8">
+        <img src="asset/SpektraKids.png" alt="SpektraKids" class="h-6" />
+        <img src="asset/Mascot.png" alt="Mascot" class="h-7 -ml-1" />
+      </div>
+      <div class="max-w-4xl w-full mx-auto mb-12">
+        <div class="flex items-center justify-between mb-2">
+          <span class="font-extrabold text-[#5323C6] text-sm md:text-base"
+            >Level 1</span
+          >
+          <span class="font-extrabold text-[#5323C6] text-sm md:text-base"
+            >4/5</span
+          >
+        </div>
+        <div class="w-full bg-[#E2E8F0] h-3 rounded-full overflow-hidden">
+          <div class="bg-[#93C5FD] h-full w-4/5 rounded-full"></div>
+        </div>
+      </div>
+      <div
+        class="max-w-4xl w-full mx-auto flex flex-col md:flex-row items-center justify-center gap-12 md:gap-24"
+      >
+        <div
+          class="w-64 h-64 md:w-72 md:h-72 flex items-center justify-center shrink-0"
+        >
+          <img
+            src="asset/2 3.png"
+            alt="Tes 4"
+            class="w-full h-full object-contain rounded-full shadow-sm"
+          />
+        </div>
+        <div class="w-full max-w-xs text-center md:text-left">
+          <h2 class="font-extrabold text-[#5323C6] text-base md:text-lg mb-6">
+            Angka berapa yang kamu lihat?
+          </h2>
+          <div class="grid grid-cols-2 gap-4">
+            <a
+              href="tes5.html"
+              onclick="simpan(3)"
+              class="bg-[#DBEAFE] hover:bg-[#FF902E] hover:text-white text-[#5323C6] font-extrabold text-lg py-6 rounded-2xl shadow-sm transition flex items-center justify-center"
+              >3</a
+            >
+            <a
+              href="tes5.html"
+              onclick="simpan(5)"
+              class="bg-[#DBEAFE] hover:bg-[#FF902E] hover:text-white text-[#5323C6] font-extrabold text-lg py-6 rounded-2xl shadow-sm transition flex items-center justify-center"
+              >5</a
+            >
+            <a
+              href="tes5.html"
+              onclick="simpan(6)"
+              class="bg-[#DBEAFE] hover:bg-[#FF902E] hover:text-white text-[#5323C6] font-extrabold text-lg py-6 rounded-2xl shadow-sm transition flex items-center justify-center"
+              >6</a
+            >
+            <a
+              href="tes5.html"
+              onclick="simpan(8)"
+              class="bg-[#DBEAFE] hover:bg-[#FF902E] hover:text-white text-[#5323C6] font-extrabold text-lg py-6 rounded-2xl shadow-sm transition flex items-center justify-center"
+              >8</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      function simpan(val) {
+        localStorage.setItem("t4", val);
+      }
+    </script>
+  </body>
+</html>

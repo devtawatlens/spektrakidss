@@ -1,0 +1,127 @@
+<!-- Hamburger Menu Component -->
+<div
+  id="sidebarMenu"
+  class="fixed inset-0 z-50 transition-all duration-300 pointer-events-none opacity-0"
+>
+  <!-- Backdrop / Latar Belakang Gelap Transparan -->
+  <div
+    id="sidebarOverlay"
+    onclick="toggleMenu()"
+    class="absolute inset-0 bg-black/40 transition-opacity duration-300 opacity-0"
+  ></div>
+
+  <!-- Panel Menu dari Kiri -->
+  <div
+    id="sidebarPanel"
+    class="absolute top-0 left-0 bottom-0 w-80 bg-[#FFFDF6] shadow-2xl p-8 flex flex-col justify-between transform -translate-x-full transition-transform duration-300 ease-in-out"
+  >
+    <div>
+      <!-- Tombol Tutup (X) -->
+      <button
+        onclick="toggleMenu()"
+        class="text-gray-700 hover:text-black mb-8 text-xl font-bold"
+      >
+        ✕
+      </button>
+
+      <!-- Logo SpektraKids di Menu -->
+      <div class="mb-12">
+        <img
+          src="asset/SpektraKids.png"
+          alt="SpektraKids"
+          class="h-6 object-contain"
+        />
+      </div>
+
+      <!-- Daftar Menu Navigasi -->
+      <nav class="flex flex-col gap-6">
+        <a
+          href="profil.html"
+          class="flex items-center gap-4 text-[#5323C6] font-bold text-lg hover:opacity-80 transition"
+        >
+          <!-- Icon Profil -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+            />
+          </svg>
+          Profil
+        </a>
+
+        <a
+          href="materi.html"
+          class="flex items-center gap-4 text-[#5323C6] font-bold text-lg hover:opacity-80 transition"
+        >
+          <!-- Icon Materi / Kaca Pembesar -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+            />
+          </svg>
+          Materi
+        </a>
+
+        <a
+          href="tentang-kami.html"
+          class="flex items-center gap-4 text-[#5323C6] font-bold text-lg hover:opacity-80 transition"
+        >
+          <!-- Icon Tentang Kami -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+            />
+          </svg>
+          Tentang Kami
+        </a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById("sidebarMenu");
+    const overlay = document.getElementById("sidebarOverlay");
+    const panel = document.getElementById("sidebarPanel");
+
+    if (menu.classList.contains("pointer-events-none")) {
+      // Buka Menu
+      menu.classList.remove("pointer-events-none", "opacity-0");
+      menu.classList.add("opacity-100");
+      overlay.classList.remove("opacity-0");
+      panel.classList.remove("-translate-x-full");
+    } else {
+      // Tutup Menu
+      menu.classList.add("opacity-0");
+      overlay.classList.add("opacity-0");
+      panel.classList.add("-translate-x-full");
+      setTimeout(() => {
+        menu.classList.add("pointer-events-none");
+      }, 300);
+    }
+  }
+</script>

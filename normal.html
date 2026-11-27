@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpektraKids - Normal Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#FFFDF6] min-h-screen flex flex-col justify-between p-6 md:p-12"
+  >
+    <!-- HEADER: LOGO SPEKTRAKIDS -->
+    <div>
+      <div class="flex items-center gap-2 mb-8">
+        <img src="asset/SpektraKids.png" alt="SpektraKids" class="h-6" />
+        <img src="asset/Mascot.png" alt="Mascot" class="h-7 -ml-1" />
+      </div>
+
+      <!-- KONTEN UTAMA (GAMBAR & PENJELASAN) -->
+      <div
+        class="max-w-4xl w-full mx-auto my-auto flex flex-col md:flex-row items-center gap-8 md:gap-16 py-8"
+      >
+        <!-- Kolom Kiri: Gambar Roda Warna Normal -->
+        <div
+          class="w-64 h-64 md:w-80 md:h-80 flex items-center justify-center shrink-0"
+        >
+          <img
+            src="asset/Normal.png"
+            alt="Normal Vision"
+            class="w-full h-full object-contain"
+          />
+        </div>
+
+        <!-- Kolom Kanan: Teks Penjelasan -->
+        <div class="w-full bg-white border border-orange-100 rounded-3xl p-6 md:p-8 shadow-sm text-left">
+          <h1 class="text-3xl md:text-4xl font-extrabold text-[#FF902E] mb-4">
+            Normal Vision
+          </h1>
+          <p class="text-gray-700 text-sm md:text-base mb-4 leading-relaxed">
+            Pernah melihat pelangi? Indah sekali, bukan?
+          </p>
+          <p class="text-gray-700 text-sm md:text-base leading-relaxed">
+            Orang dengan penglihatan normal dapat melihat dan membedakan
+            berbagai warna, seperti merah, kuning, hijau, dan biru. Mata mereka
+            dapat mengenali warna-warna tersebut dengan baik.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOMBOL KEMBALI DI POJOK KIRI BAWAH -->
+    <div>
+      <a
+        href="variasi-warna.html"
+        class="inline-block bg-[#FF902E] hover:bg-[#e07b22] text-white font-bold text-sm px-8 py-3 rounded-xl shadow-md transition"
+      >
+        Kembali
+      </a>
+    </div>
+  </body>
+</html>
