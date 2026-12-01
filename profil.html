@@ -16,7 +16,7 @@
     </style>
   </head>
   <body
-    class="bg-[#FFFDF6] min-h-screen flex flex-col justify-between p-6 md:p-12 relative overflow-x-hidden"
+    class="bg-[#FFF9ED] min-h-screen flex flex-col p-5 md:p-10 relative overflow-x-hidden"
   >
     <!-- HEADER / HAMBURGER MENU BUTTON -->
     <div>
@@ -39,97 +39,217 @@
           ></path>
         </svg>
       </button>
+        
+   <!-- PROFIL SISWA -->
+<div class="flex items-center gap-3 ml-3 mt-2 mb-8">
+  <div
+    class="w-20 h-20 rounded-2xl border border-gray-200
+    overflow-hidden bg-white shrink-0 flex items-center justify-center"
+  >
+    <img
+      id="profilFoto"
+      src="asset/Mascot.png"
+      alt="Foto Siswa"
+      class="w-full h-full object-cover"
+    />
+  </div>
 
-      <!-- KARTU PROFIL SISWA -->
-      <div
-        class="bg-white border border-orange-100 rounded-3xl p-6 shadow-sm flex items-center gap-5 max-w-4xl mx-auto mb-8"
-      >
-        <!-- Foto Profil (Ditarik dari localStorage atau default Mascot) -->
-        <div
-          class="w-24 h-24 rounded-2xl border border-gray-200 overflow-hidden bg-gray-50 shrink-0 flex items-center justify-center"
-        >
-          <img
-            id="profilFoto"
-            src="asset/Mascot.png"
-            alt="Foto Siswa"
-            class="w-full h-full object-cover"
-          />
-        </div>
-        <div>
-          <h2
-            id="profilNama"
-            class="text-xl md:text-2xl font-extrabold text-[#5323C6]"
-          >
-            Halo, Carmen!
-          </h2>
-          <p class="text-gray-500 text-xs md:text-sm mt-0.5">
-            Siap lanjut petualangan hari ini?
-          </p>
-        </div>
-      </div>
+  <div>
+    <h2
+      id="profilNama"
+      class="text-lg md:text-2xl font-extrabold text-[#5323C6]"
+    >
+      Halo, Carmen!
+    </h2>
+
+    <p class="text-xs md:text-sm text-gray-500 mt-1">
+      Siap lanjut petualangan hari ini?
+    </p>
+  </div>
+</div>
     </div>
 
-    <!-- KONTEN UTAMA: KARTU MENU (TES & MATERI) -->
-    <div
-      class="max-w-4xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 my-auto"
-    >
-      <!-- Card 1: Tes Warna Ishihara -->
+   
+      <!-- KONTEN UTAMA: 4 KARTU MENU -->
       <div
-        class="bg-white border border-gray-200 rounded-3xl p-6 flex flex-col justify-between shadow-sm"
+        class="w-full max-w-[430px] md:max-w-[900px] mx-auto
+        grid grid-cols-2 gap-4 md:gap-7 mt-8 mb-4"
       >
-        <div>
-          <h3 class="font-extrabold text-[#5323C6] text-lg mb-0.5">
-            Tes Warna Ishihara
-          </h3>
-          <p class="text-xs text-gray-400 mb-6">Coba Tes</p>
-        </div>
-        <div class="flex items-center justify-between">
-          <div class="w-20 h-20 flex items-center justify-center">
+
+        <!-- CARD 1: TES WARNA ISHIHARA -->
+        <div
+          class="bg-white border border-gray-200 rounded-xl
+          p-3 md:p-6 flex flex-col justify-between
+          min-h-[137px] md:min-h-[190px]"
+        >
+          <div>
+            <h3 class="font-extrabold text-[#5323C6] text-xs md:text-lg">
+              Tes Warna Ishihara
+            </h3>
+            <p class="text-[9px] md:text-sm text-gray-400 mt-0.5">
+              Coba Tes
+            </p>
+          </div>
+
+          <div class="flex items-end justify-between gap-2 mt-3">
             <img
               src="asset/Normal.png"
-              alt="Normal"
-              class="w-full h-full object-contain"
+              alt="Tes Warna"
+              class="w-14 h-14 md:w-20 md:h-20 object-contain"
             />
-          </div>
-          <a
-            href="petunjuk.html"
-            class="bg-[#FF902E] hover:bg-[#e07b22] text-white font-bold text-sm px-8 py-2.5 rounded-xl shadow-md transition"
-          >
-            Mulai
-          </a>
-        </div>
-      </div>
 
-      <!-- Card 2: Mengenal Mata -->
-      <div
-        class="bg-white border border-gray-200 rounded-3xl p-6 flex flex-col justify-between shadow-sm"
-      >
-        <div>
-          <h3 class="font-extrabold text-[#5323C6] text-lg mb-0.5">
-            Mengenal Mata
-          </h3>
-          <p class="text-xs text-gray-400 mb-6">
-            Bagaimana mata melihat warna?
-          </p>
+            <a
+              href="petunjuk.html"
+              class="bg-[#FF902E] hover:bg-[#e07b22]
+              text-white font-bold text-[10px] md:text-sm
+              px-4 md:px-7 py-1.5 md:py-2 rounded-lg shadow-sm"
+            >
+              Mulai
+            </a>
+          </div>
         </div>
-        <div class="flex items-center justify-between">
-          <div class="w-20 h-20 flex items-center justify-center">
+
+
+        <!-- CARD 2: MENGENAL MATA -->
+        <div
+          class="bg-white border border-gray-200 rounded-xl
+          p-3 md:p-6 flex flex-col justify-between
+          min-h-[137px] md:min-h-[190px]"
+        >
+          <div>
+            <h3 class="font-extrabold text-[#5323C6] text-xs md:text-lg">
+              Mengenal Mata
+            </h3>
+            <p class="text-[9px] md:text-sm text-gray-400 mt-0.5">
+              Bagaimana mata melihat warna?
+            </p>
+          </div>
+
+          <div class="flex items-end justify-between gap-2 mt-3">
             <img
               src="asset/Mata lagi.png"
-              alt="Mata"
-              class="w-full h-full object-contain"
+              alt="Mengenal Mata"
+              class="w-16 h-14 md:w-24 md:h-20 object-contain"
             />
-          </div>
-          <a
-            href="materi.html"
-            class="bg-[#FF902E] hover:bg-[#e07b22] text-white font-bold text-sm px-8 py-2.5 rounded-xl shadow-md transition"
-          >
-            Belajar
-          </a>
-        </div>
-      </div>
-    </div>
 
+            <a
+              href="materi.html"
+              class="bg-[#FF902E] hover:bg-[#e07b22]
+              text-white font-bold text-[10px] md:text-sm
+              px-4 md:px-7 py-1.5 md:py-2 rounded-lg shadow-sm"
+            >
+              Belajar
+            </a>
+          </div>
+        </div>
+
+
+        <!-- CARD 3: MINI QUIZ -->
+        <div
+          class="bg-white border border-gray-200 rounded-xl
+          p-3 md:p-6 flex flex-col justify-between
+          min-h-[137px] md:min-h-[190px]"
+        >
+          <div>
+            <h3 class="font-extrabold text-[#5323C6] text-xs md:text-lg">
+              Mini Quiz
+            </h3>
+            <p class="text-[9px] md:text-sm text-gray-400 mt-0.5">
+              Coba Quiz
+            </p>
+          </div>
+
+          <div class="flex items-end justify-between gap-2 mt-3">
+            <!-- Ilustrasi Mini Quiz -->
+            <svg
+              viewBox="0 0 100 100"
+              class="w-14 h-14 md:w-20 md:h-20"
+              fill="none"
+            >
+              <rect x="22" y="15" width="58" height="76"
+                rx="7" fill="#E8F5FA" stroke="#477D9B" stroke-width="4"/>
+              <rect x="34" y="9" width="34" height="13"
+                rx="5" fill="#A9D6E8" stroke="#477D9B" stroke-width="3"/>
+              <g stroke="#477D9B" stroke-width="3" stroke-linecap="round">
+                <circle cx="36" cy="39" r="6" fill="white"/>
+                <path d="M33 39l2 2 4-5"/>
+                <path d="M49 39h20"/>
+                <circle cx="36" cy="57" r="6" fill="white"/>
+                <path d="M33 57l2 2 4-5"/>
+                <path d="M49 57h20"/>
+                <circle cx="36" cy="75" r="6" fill="white"/>
+                <path d="M33 75l2 2 4-5"/>
+                <path d="M49 75h20"/>
+              </g>
+              <g fill="#477D9B">
+                <circle cx="32" cy="9" r="4"/>
+                <circle cx="50" cy="9" r="4"/>
+                <circle cx="68" cy="9" r="4"/>
+              </g>
+            </svg>
+
+            <a
+              href="#"
+              class="bg-[#FF902E] hover:bg-[#e07b22]
+              text-white font-bold text-[10px] md:text-sm
+              px-4 md:px-7 py-1.5 md:py-2 rounded-lg shadow-sm"
+            >
+              Tes
+            </a>
+          </div>
+        </div>
+
+
+        <!-- CARD 4: PUZZLE -->
+        <div
+          class="bg-white border border-gray-200 rounded-xl
+          p-3 md:p-6 flex flex-col justify-between
+          min-h-[137px] md:min-h-[190px]"
+        >
+          <div>
+            <h3 class="font-extrabold text-[#5323C6] text-xs md:text-lg">
+              Puzzle
+            </h3>
+            <p class="text-[9px] md:text-sm text-gray-400 mt-0.5">
+              Coba Game
+            </p>
+          </div>
+
+          <div class="flex items-end justify-between gap-2 mt-3">
+            <!-- Ilustrasi Puzzle / Gamepad -->
+            <img
+              src="asset/Stick PS.png"
+              alt="Ilustrasi Puzzle Game"
+              class="w-16 h-14 md:w-24 md:h-20 object-contain"
+            />
+
+              <path
+                d="M22 16 Q12 16 9 30 L3 55 Q1 67 13 66
+                L30 54 H70 L87 66 Q99 67 97 55
+                L91 30 Q88 16 78 16 H22Z"
+                fill="#75429C" stroke="#512D72" stroke-width="3"
+              />
+              <path
+                d="M27 29v19M17 38h20"
+                stroke="#292044" stroke-width="6" stroke-linecap="round"
+              />
+              <circle cx="70" cy="32" r="5" fill="#E8C53A"/>
+              <circle cx="81" cy="43" r="5" fill="#E85C82"/>
+              <circle cx="61" cy="44" r="5" fill="#52B5A3"/>
+            </svg>
+
+            <a
+              href="#"
+              class="bg-[#FF902E] hover:bg-[#e07b22]
+              text-white font-bold text-[10px] md:text-sm
+              px-4 md:px-7 py-1.5 md:py-2 rounded-lg shadow-sm"
+            >
+              Main
+            </a>
+          </div>
+        </div>
+
+      </div>
     <div></div>
 
     <!-- HAMBURGER SIDEBAR MENU (Tampil dari kiri ketika di klik) -->
@@ -216,6 +336,28 @@
             </svg>
             Tentang Kami
           </a>
+
+          <!-- Menu Logout -->
+        <button
+          type="button"
+          onclick="logout()"
+          class="flex items-center gap-4 text-[#E32636] font-bold text-lg hover:opacity-80 transition text-left"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M10 17l5-5-5-5m5 5H3m9-9h6a2 2 0 012 2v14a2 2 0 01-2 2h-6"
+            />
+          </svg>
+          Keluar
+        </button>
         </nav>
       </div>
     </div>
@@ -228,6 +370,17 @@
         const overlay = document.getElementById("sidebarOverlay");
         sidebar.classList.toggle("-translate-x-full");
         overlay.classList.toggle("hidden");
+      }
+
+      // Fungsi Logout
+      function logout() {
+        const konfirmasi = confirm(
+          "Apakah kamu yakin ingin keluar?"
+        );
+
+        if (konfirmasi) {
+          window.location.href = "logout.html";
+        }
       }
 
       // Menangkap data nama dan foto dari halaman isi data (localStorage)

@@ -97,6 +97,28 @@
           </svg>
           Tentang Kami
         </a>
+
+           <!-- Menu Logout -->
+        <button
+          type="button"
+          onclick="logout()"
+          class="flex items-center gap-4 text-[#E32636] font-bold text-lg hover:opacity-80 transition text-left"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M10 17l5-5-5-5m5 5H3m9-9h6a2 2 0 012 2v14a2 2 0 01-2 2h-6"
+            />
+          </svg>
+          Keluar
+        </button>
       </nav>
     </div>
   </div>
@@ -123,5 +145,16 @@
         menu.classList.add("pointer-events-none");
       }, 300);
     }
+  }
+
+ 
+  function logout() {
+  const konfirmasi = confirm(
+    "Apakah kamu yakin ingin keluar?"
+  );
+
+  if (konfirmasi) {
+    window.location.href = "logout.html";
+  }
   }
 </script>

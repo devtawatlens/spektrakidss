@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keluar - SpektraKids</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #FFFDF6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .logout-container {
+      padding: 30px;
+    }
+
+    .logo {
+      width: 180px;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #5323C6;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #777;
+      margin-bottom: 25px;
+    }
+
+    .btn-login {
+      display: inline-block;
+      background-color: #5323C6;
+      color: white;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-login:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="logout-container">
+
+    <img
+      src="asset/SpektraKids.png"
+      alt="SpektraKids"
+      class="logo"
+    >
+
+    <h2>Berhasil Keluar!</h2>
+
+    <p>
+      Kamu telah berhasil keluar dari akun SpektraKids.
+    </p>
+
+    <a href="login.html" class="btn-login">
+      Kembali ke Login
+    </a>
+
+  </div>
+
+  <script>
+    // Menghapus sesi pengguna
+    sessionStorage.clear();
+  </script>
+
+</body>
+</html>
